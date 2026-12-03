@@ -1,4 +1,5 @@
 // dacutanan, rhiza mae j. bsit 3-a
+//activity 5
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, FlatList, SafeAreaView, StyleSheet, Text, View } from 'react-native';
 
